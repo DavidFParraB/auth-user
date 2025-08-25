@@ -1,0 +1,22 @@
+package co.com.bancolombia.model.usuario;
+import lombok.Builder;
+import lombok.AllArgsConstructor;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
+
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
+@Builder(toBuilder = true)
+public class Usuario {
+
+    private String nombres;
+    private String apellidos;
+    private String fechaNacimiento;
+    private String direccion;
+    private String telefono;
+    private String email;
+    private Float salarioBase;
+}
